@@ -1,0 +1,5 @@
+{
+  "name": "WebFrenzy 2026 - Support Ticket Dashboard",
+  "description": "A comprehensive customer support ticket management system featuring CRUD operations, user authentication, priority tracking, and overdue alerts.",
+  "requestFramePermissions": []
+}
